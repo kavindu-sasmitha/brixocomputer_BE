@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BX-LPT-001",
+    "name": "ASUS ROG Zephyrus G16 (2024) OLED Gaming Laptop",
+    "brand": "ASUS ROG",
+    "category": "laptops",
+    "subCategory": "Gaming",
+    "regularPrice": 845000,
+    "cashPrice": 819990,
+    "badge": "Bestseller",
+    "badgeType": "hot",
+    "inStock": true,
+    "stockCount": 6,
+    "condition": "Brand New",
+    "warranty": "2 Years Official ASUS Global Warranty",
+    "rating": 4.9,
+    "reviewCount": 38,
+    "specs": {
+      "processor": "Intel Core Ultra 9 185H (16 Cores, up to 5.1GHz)",
+      "ram": "32GB LPDDR5X 7467MHz Dual Channel",
+      "storage": "1TB PCIe 4.0 NVMe M.2 SSD",
+      "gpu": "NVIDIA GeForce RTX 4080 12GB GDDR6",
+      "display": "16.0\" 2.5K (2560 x 1600) OLED 240Hz 0.2ms 100% DCI-P3 G-Sync",
+      "battery": "90WHrs 4-cell Li-ion (Up to 10 hrs)",
+      "weight": "1.85 kg CNC Aluminum Chassis",
+      "os": "Windows 11 Home Genuine"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1603302576837-37561b2e2302?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1593642632823-8f785ba67e45?auto=format&fit=crop&w=900&q=80"
+    ],
+    "colors": [
+      "Eclipse Gray",
+      "Platinum White"
+    ],
+    "shortDesc": "Ultra-slim CNC unibody with 240Hz OLED ROG Nebula display and powered by Intel Core Ultra 9 with RTX 4080 graphics.",
+    "isFeatured": true,
+    "isNew": true,
+    "isDeal": false
+  },
+  {
+    "id": "BX-LPT-002",
+    "name": "Apple MacBook Pro 16\" M3 Max (Space Black)",
+    "brand": "Apple",
+    "category": "laptops",
+    "subCategory": "MacBooks",
+    "regularPrice": 1090000,
+    "cashPrice": 1049990,
+    "badge": "Official Apple",
+    "badgeType": "sale",
+    "inStock": true,
+    "stockCount": 3,
+    "condition": "Brand New",
+    "warranty": "1 Year Apple Care + Brixo Direct Support",
+    "rating": 5,
+    "reviewCount": 42,
+    "specs": {
+      "processor": "Apple M3 Max (14-Core CPU, 30-Core GPU)",
+      "ram": "36GB Unified Memory",
+      "storage": "1TB Superfast SSD Storage",
+      "gpu": "Integrated 30-Core GPU with Hardware Ray Tracing",
+      "display": "16.2\" Liquid Retina XDR (3456 x 2234) 1600 nits ProMotion 120Hz",
+      "battery": "100Wh battery (Up to 22 hours playback)",
+      "weight": "2.14 kg Space Black",
+      "os": "macOS Sonoma"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=900&q=80"
+    ],
+    "colors": [
+      "Space Black",
+      "Silver"
+    ],
+    "shortDesc": "Mind-blowing performance for extreme creative workloads, 3D artists and machine learning engineering with M3 Max.",
+    "isFeatured": true,
+    "isNew": false,
+    "isDeal": false
+  },
+  {
+    "id": "BX-LPT-003",
+    "name": "Lenovo Legion Pro 7i Gen 9 (16\" WQXGA 240Hz)",
+    "brand": "Lenovo",
+    "category": "laptops",
+    "subCategory": "Gaming",
+    "regularPrice": 760000,
+    "cashPrice": 729990,
+    "badge": "Sale",
+    "badgeType": "sale",
+    "inStock": true,
+    "stockCount": 6,
+    "condition": "Brand New",
+    "warranty": "2 Years Lenovo Legion Ultimate Support",
+    "rating": 4.8,
+    "reviewCount": 29,
+    "specs": {
+      "processor": "Intel Core i9-14900HX (24 Cores, 32 Threads)",
+      "ram": "32GB DDR5 5600MHz (2x16GB)",
+      "storage": "1TB M.2 PCIe Gen4 NVMe SSD",
+      "gpu": "NVIDIA GeForce RTX 4080 12GB GDDR6 (175W TGP)",
+      "display": "16.0\" WQXGA (2560x1600) IPS 500nits 240Hz DisplayHDR 400",
+      "battery": "99.99Wh with Super Rapid Charge Pro",
+      "weight": "2.62 kg",
+      "os": "Windows 11 Home"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?auto=format&fit=crop&w=900&q=80"
+    ],
+    "colors": [
+      "Onyx Grey"
+    ],
+    "shortDesc": "Engineered for tournament esports dominance with Coldfront Vapor vapor-chamber cooling and AI-tuned performance.",
+    "isFeatured": true,
+    "isNew": true,
+    "isDeal": true
+  },
+  {
+    "id": "BX-LPT-004",
+    "name": "Dell XPS 16 9640 (4K+ OLED InfinityEdge)",
+    "brand": "Dell Alienware",
+    "category": "laptops",
+    "subCategory": "Ultrabooks",
+    "regularPrice": 685000,
+    "cashPrice": 659990,
+    "badge": "Executive Pick",
+    "badgeType": "hot",
+    "inStock": true,
+    "stockCount": 2,
+    "condition": "Brand New",
+    "warranty": "2 Years Dell Premier On-Site Warranty",
+    "rating": 4.7,
+    "reviewCount": 19,
+    "specs": {
+      "processor": "Intel Core Ultra 7 155H (16 Cores, 22 Threads)",
+      "ram": "32GB LPDDR5X 7467MHz Dual Channel",
+      "storage": "1TB M.2 PCIe NVMe SSD",
+      "gpu": "NVIDIA GeForce RTX 4060 8GB GDDR6",
+      "display": "16.3\" 4K+ (3840 x 2400) OLED Touch Display 100% DCI-P3",
+      "battery": "99.5Wh battery",
+      "weight": "2.13 kg CNC Machined Platinum",
+      "os": "Windows 11 Pro"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=900&q=80"
+    ],
+    "colors": [
+      "Platinum Silver",
+      "Graphite"
+    ],
+    "shortDesc": "Sculpted CNC aluminum body with capacitive touch row, seamless glass touchpad, and 4K+ OLED InfinityEdge screen.",
+    "isFeatured": false,
+    "isNew": false,
+    "isDeal": false
+  },
+  {
+    "id": "BX-LPT-005",
+    "name": "MSI Raider GE78 HX 14V (i9-14900HX / RTX 4090)",
+    "brand": "MSI",
+    "category": "laptops",
+    "subCategory": "Gaming",
+    "regularPrice": 1250000,
+    "cashPrice": 1199990,
+    "badge": "Flagship Titan",
+    "badgeType": "hot",
+    "inStock": true,
+    "stockCount": 2,
+    "condition": "Brand New",
+    "warranty": "2 Years MSI International Warranty",
+    "rating": 4.9,
+    "reviewCount": 14,
+    "specs": {
+      "processor": "Intel Core i9-14900HX (up to 5.8 GHz)",
+      "ram": "64GB DDR5 5600MHz (2x32GB)",
+      "storage": "2TB PCIe Gen5 NVMe M.2 SSD",
+      "gpu": "NVIDIA GeForce RTX 4090 16GB GDDR6 (175W TGP)",
+      "display": "17.0\" QHD+ (2560x1600) 240Hz 100% DCI-P3 IPS-Level",
+      "battery": "99.9Wh 4-Cell Battery",
+      "weight": "3.1 kg Matrix Lightbar Rig",
+      "os": "Windows 11 Home"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1544652478-6653e09f18a2?auto=format&fit=crop&w=900&q=80"
+    ],
+    "colors": [
+      "Core Black with RGB Matrix"
+    ],
+    "shortDesc": "Uncompromising desktop replacement with RTX 4090 laptop GPU and full Mystic Light matrix bar illumination.",
+    "isFeatured": true,
+    "isNew": true,
+    "isDeal": false
+  },
+  {
+    "id": "BX-PC-001",
+    "name": "Brixo Apex Titan Custom Gaming Rig (Ryzen 9 7950X3D / RTX 4090)",
+    "brand": "Brixo Computers",
+    "category": "desktops",
+    "subCategory": "Custom Builds",
+    "regularPrice": 1450000,
+    "cashPrice": 1399990,
+    "badge": "Ultimate Rig",
+    "badgeType": "hot",
+    "inStock": true,
+    "stockCount": 3,
+    "condition": "Brand New (Handcrafted & Benchmarked)",
+    "warranty": "3 Years Brixo Comprehensive On-Site Warranty + Lifetime Support",
+    "rating": 5,
+    "reviewCount": 27,
+    "specs": {
+      "processor": "AMD Ryzen 9 7950X3D (16C/32T 3D V-Cache)",
+      "motherboard": "ASUS ROG Crosshair X670E Hero WiFi 6E",
+      "ram": "64GB (2x32GB) Corsair Dominator Titanium DDR5-6000MHz CL30",
+      "gpu": "ASUS ROG Strix GeForce RTX 4090 24GB White Edition OC",
+      "storage": "2TB Samsung 990 Pro Gen4 NVMe (7450MB/s) + 4TB Crucial T700",
+      "cooling": "Lian Li Galahad II LCD 360mm ARGB Liquid Cooler",
+      "psu": "Seasonic Prime TX-1300W 80+ Titanium ATX 3.0",
+      "case": "Lian Li O11 Dynamic EVO RGB Snow White"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=900&q=80"
+    ],
+    "colors": [
+      "Snow White Edition",
+      "Stealth Obsidian Black"
+    ],
+    "shortDesc": "Zero compromise 4K 144FPS+ gaming, AI training & Maya 3D rendering desktop with custom sleeved cabling.",
+    "isFeatured": true,
+    "isNew": true,
+    "isDeal": false
+  },
+  {
+    "id": "BX-PC-002",
+    "name": "Brixo Phantom V2 Esports Edition (i7-14700K / RTX 4070 Ti Super)",
+    "brand": "Brixo Computers",
+    "category": "desktops",
+    "subCategory": "Gaming PCs",
+    "regularPrice": 790000,
+    "cashPrice": 759990,
+    "badge": "Best Value Gaming",
+    "badgeType": "sale",
+    "inStock": true,
+    "stockCount": 5,
+    "condition": "Brand New",
+    "warranty": "3 Years Brixo Warranty with Stress-Test Certification",
+    "rating": 4.9,
+    "reviewCount": 31,
+    "specs": {
+      "processor": "Intel Core i7-14700K (20 Cores, 28 Threads up to 5.6GHz)",
+      "motherboard": "MSI MAG Z790 Tomahawk Max WiFi",
+      "ram": "32GB (2x16GB) Kingston Fury Renegade RGB DDR5 6400MHz",
+      "gpu": "Gigabyte GeForce RTX 4070 Ti SUPER Gaming OC 16GB",
+      "storage": "1TB Kingston KC3000 PCIe 4.0 NVMe SSD (7000MB/s)",
+      "cooling": "DeepCool LT720 360mm High-Performance AIO",
+      "psu": "Corsair RM850e 850W 80+ Gold Fully Modular",
+      "case": "NZXT H6 Flow Dual-Chamber Tempered Glass"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=900&q=80"
+    ],
+    "colors": [
+      "Matte Black RGB"
+    ],
+    "shortDesc": "Engineered specifically for 1440p high-refresh gaming, streaming and YouTube video editing with RTX 4070 Ti Super.",
+    "isFeatured": true,
+    "isNew": false,
+    "isDeal": true
+  },
+  {
+    "id": "BX-GPU-001",
+    "name": "ASUS ROG Strix GeForce RTX 4090 24GB GDDR6X OC Edition",
+    "brand": "ASUS ROG",
+    "category": "components",
+    "subCategory": "Graphics Cards",
+    "regularPrice": 695000,
+    "cashPrice": 669990,
+    "badge": "Top Tier GPU",
+    "badgeType": "hot",
+    "inStock": true,
+    "stockCount": 4,
+    "condition": "Brand New",
+    "warranty": "3 Years ASUS Official Warranty",
+    "rating": 5,
+    "reviewCount": 19,
+    "specs": {
+      "processor": "NVIDIA Ada Lovelace Architecture (16,384 CUDA Cores)",
+      "ram": "24GB GDDR6X 384-Bit Memory",
+      "storage": "Boost Clock: 2640 MHz (OC Mode)",
+      "gpu": "PCIe 4.0 x16, 2x HDMI 2.1a, 3x DisplayPort 1.4a",
+      "psu": "1000W Recommended (16-pin 12VHPWR)",
+      "cooling": "3.5-Slot Axial-Tech Fans with Vented Exoskeleton"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=900&q=80"
+    ],
+    "colors": [
+      "Strix Black"
+    ],
+    "shortDesc": "The reigning king of graphics performance with die-cast shroud, frame, and backplate for extreme heat dissipation.",
+    "isFeatured": true,
+    "isNew": true,
+    "isDeal": false
+  },
+  {
+    "id": "BX-CPU-001",
+    "name": "AMD Ryzen 7 7800X3D Desktop Processor (8C/16T, 104MB Cache)",
+    "brand": "AMD",
+    "category": "components",
+    "subCategory": "Processors",
+    "regularPrice": 165000,
+    "cashPrice": 154990,
+    "badge": "Gamer #1 Pick",
+    "badgeType": "sale",
+    "inStock": true,
+    "stockCount": 12,
+    "condition": "Brand New Sealed",
+    "warranty": "3 Years AMD Official Warranty",
+    "rating": 4.9,
+    "reviewCount": 48,
+    "specs": {
+      "processor": "8 Cores / 16 Threads Zen 4 Architecture",
+      "ram": "DDR5 Support with AMD EXPO Technology",
+      "storage": "Socket AM5 Platform Ready",
+      "gpu": "AMD Radeon Graphics Integrated",
+      "ports": "104MB Combined Cache (96MB 3D V-Cache)"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1555680202-c86f0e12f086?auto=format&fit=crop&w=900&q=80"
+    ],
+    "colors": [],
+    "shortDesc": "The world’s best pure gaming processor with 3D V-Cache technology delivering unmatched FPS in competitive titles.",
+    "isFeatured": true,
+    "isNew": false,
+    "isDeal": true
+  },
+  {
+    "id": "BX-MON-001",
+    "name": "ASUS ROG Swift OLED PG32UCDM 32\" 4K 240Hz Gaming Monitor",
+    "brand": "ASUS ROG",
+    "category": "monitors",
+    "subCategory": "Monitors",
+    "regularPrice": 460000,
+    "cashPrice": 439990,
+    "badge": "4K 240Hz QD-OLED",
+    "badgeType": "hot",
+    "inStock": true,
+    "stockCount": 3,
+    "condition": "Brand New",
+    "warranty": "3 Years ASUS Official Warranty (including OLED Burn-in)",
+    "rating": 5,
+    "reviewCount": 16,
+    "specs": {
+      "display": "31.5-inch 4K UHD (3840 x 2160) QD-OLED Panel",
+      "refresh": "240Hz Ultra-Fast Refresh Rate",
+      "response": "0.03ms (GTG) Response Time",
+      "ports": "DisplayPort 1.4 DSC, 2x HDMI 2.1, USB-C 90W Power Delivery",
+      "cooling": "Custom Graphene Film Heatsink"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=900&q=80"
+    ],
+    "colors": [
+      "Titanium Gray"
+    ],
+    "shortDesc": "Gen 3 QD-OLED panel featuring 4K pixel clarity, stunning color vibrancy, and instant 0.03ms pixel response.",
+    "isFeatured": true,
+    "isNew": true,
+    "isDeal": false
+  },
+  {
+    "id": "BX-SSD-001",
+    "name": "Samsung 990 PRO 2TB PCIe 4.0 NVMe M.2 Internal SSD",
+    "brand": "Samsung",
+    "category": "storage",
+    "subCategory": "SSD/HDD",
+    "regularPrice": 79000,
+    "cashPrice": 74990,
+    "badge": "Speed King",
+    "badgeType": "sale",
+    "inStock": true,
+    "stockCount": 15,
+    "condition": "Brand New",
+    "warranty": "5 Years Samsung Official Warranty",
+    "rating": 4.9,
+    "reviewCount": 35,
+    "specs": {
+      "readSpeed": "Sequential Read speeds up to 7,450 MB/s",
+      "writeSpeed": "Sequential Write speeds up to 6,900 MB/s",
+      "interface": "PCIe Gen 4.0 x4, NVMe 2.0",
+      "ports": "M.2 2280 Heatsink-Ready"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?auto=format&fit=crop&w=900&q=80"
+    ],
+    "colors": [],
+    "shortDesc": "Reaches near-theoretical max speeds of PCIe 4.0. Ideal for heavy 4K/8K video workloads and fast PS5 expansion.",
+    "isFeatured": false,
+    "isNew": false,
+    "isDeal": true
+  },
+  {
+    "id": "BX-PER-001",
+    "name": "Logitech G PRO X SUPERLIGHT 2 Wireless Gaming Mouse",
+    "brand": "Logitech G",
+    "category": "peripherals",
+    "subCategory": "Mice",
+    "regularPrice": 48000,
+    "cashPrice": 44990,
+    "badge": "Esports Standard",
+    "badgeType": "hot",
+    "inStock": true,
+    "stockCount": 8,
+    "condition": "Brand New",
+    "warranty": "2 Years Official Logitech Warranty",
+    "rating": 4.8,
+    "reviewCount": 52,
+    "specs": {
+      "weight": "60 grams Ultra-Lightweight",
+      "sensor": "HERO 2 Sensor (up to 32,000 DPI, 500+ IPS)",
+      "switches": "LIGHTFORCE Hybrid Optical-Mechanical",
+      "battery": "Up to 95 Hours of Continuous Motion"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?auto=format&fit=crop&w=900&q=80"
+    ],
+    "colors": [
+      "Black",
+      "White",
+      "Magenta"
+    ],
+    "shortDesc": "The next evolution of the mouse trusted by world-championship CS2 and Valorant pros worldwide.",
+    "isFeatured": true,
+    "isNew": false,
+    "isDeal": false
+  },
+  {
+    "id": "BX-PRE-001",
+    "name": "Certified Pre-Owned Apple MacBook Pro 14\" M1 Pro (Space Gray)",
+    "brand": "Apple",
+    "category": "pre-owned",
+    "subCategory": "Laptops",
+    "regularPrice": 385000,
+    "cashPrice": 355000,
+    "badge": "Grade A+ Pristine",
+    "badgeType": "certified",
+    "inStock": true,
+    "stockCount": 2,
+    "condition": "Grade A+ Pristine (96% Battery Health / 48 Cycle Count)",
+    "warranty": "6 Months Comprehensive Brixo Store Warranty + 1 Month Replacement",
+    "rating": 4.9,
+    "reviewCount": 18,
+    "specs": {
+      "processor": "Apple M1 Pro (8-Core CPU, 14-Core GPU)",
+      "ram": "16GB Unified RAM",
+      "storage": "512GB High Speed SSD",
+      "display": "14.2\" Liquid Retina XDR 120Hz ProMotion",
+      "battery": "96% Original Battery Health, 48 Cycles only"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=900&q=80"
+    ],
+    "colors": [
+      "Space Gray"
+    ],
+    "shortDesc": "Strictly inspected through 42-point Brixo hardware diagnostic. Zero scratches, pristine chassis condition.",
+    "isFeatured": true,
+    "isNew": false,
+    "isDeal": true
+  },
+  {
+    "id": "BX-PRE-002",
+    "name": "Pre-Owned ASUS ROG Strix G15 Gaming Laptop (Ryzen 7 / RTX 3070)",
+    "brand": "ASUS ROG",
+    "category": "pre-owned",
+    "subCategory": "Laptops",
+    "regularPrice": 335000,
+    "cashPrice": 299990,
+    "badge": "Sold Out",
+    "badgeType": "soldout",
+    "inStock": false,
+    "stockCount": 0,
+    "condition": "Grade A (Minor cosmetic scuff on bottom, 91% Battery)",
+    "warranty": "6 Months Brixo Store Warranty",
+    "rating": 4.6,
+    "reviewCount": 11,
+    "specs": {
+      "processor": "AMD Ryzen 7 5800H (8C/16T)",
+      "ram": "16GB DDR4 3200MHz",
+      "storage": "1TB M.2 NVMe SSD",
+      "gpu": "NVIDIA GeForce RTX 3070 8GB GDDR6 (130W)",
+      "display": "15.6\" FHD 300Hz 3ms IPS Display"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1603302576837-37561b2e2302?auto=format&fit=crop&w=900&q=80"
+    ],
+    "colors": [
+      "Eclipse Gray"
+    ],
+    "shortDesc": "Tested thermals with freshly repasted Noctua NT-H2 thermal paste. Outstanding 1080p high-FPS performance.",
+    "isFeatured": false,
+    "isNew": false,
+    "isDeal": false
+  }
+]
